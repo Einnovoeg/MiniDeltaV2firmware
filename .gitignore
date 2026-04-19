@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+.pio/
+.vscode/
+*.pyc
+__pycache__/
+AGENTS.md
+session*.md
